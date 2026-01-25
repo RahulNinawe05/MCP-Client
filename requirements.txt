@@ -1,0 +1,5 @@
+streamlit
+langchain_mcp_adapters
+langchain_groq
+dotenv
+langchain_groq
