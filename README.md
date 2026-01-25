@@ -67,7 +67,7 @@ pip install -r requirements.txt
 ```
 {
     "mcpServers": {
-        "MathServer":{
+        "Server":{
         "transport": "stdio",
         "command": r"path-uv.exe",
         "args": [
